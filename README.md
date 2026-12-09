@@ -33,7 +33,7 @@ Maybe one day i'll add per-post passwords somehow...
 ## Posts
 Now for the juicy stuffs.
 
-| id | name (optional) | desc (optional) | artist_notes (optional) | tags (optional) | rating | parent_id (optional) | file | ext | mirrors (optional) | finish_time (optional) | pass (optional) |
+| id | title (optional) | desc (optional) | notes (optional) | tags (optional) | rating | parent_id (optional) | file | ext | mirrors (optional) | finish_time (optional) | pass (optional) |
 | - | - | - | - | - | - | - | - | - | - | - | - |
 | unique id for post | name of piece | post desc (likely from social media) | any other notes you wanna add | comma-separated list of tags | rating (0 = general, 1 = questionable/mature, 2 = explicit/adult) | post's (singular) parent | relative addr to file | file ext | comma-separated list of post mirrors | time piece was finished/first posted (in ms from epoch) | pass slug |
 
@@ -44,8 +44,3 @@ If no tags are provided, the site will add `tagme` as a tag
 If a `finish_time` is supplied, then it will add the year as a tag (this will not block the site from adding a `tagme` tag)
 
 *: What it will do—it being the import tool—is use the `id` to set up things like `parent_ids` before posting
-
-# Posty Birb
-
-The load-bearing software of this tool. Find it [here](https://github.com/mvdicarlo/postybirb).
-
