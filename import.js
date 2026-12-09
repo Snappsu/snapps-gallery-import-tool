@@ -331,7 +331,7 @@ function logSuccess(msg, body = null) {
     console.log(styleText('green', `✅ ${msg}`));
 }
 
-
+// thumbnail debugging
 async function generateThumbnails() {
     let thumb = await generateThumbnail("test.png")
     await writeFile("image-thumb.webp",thumb)
